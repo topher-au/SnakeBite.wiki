@@ -19,7 +19,7 @@ Below you can see some sample data for Infinite Heaven
 
 ![](http://i.imgur.com/rDGYANZ.png)
 
-As you can see, Tex has only included the files which are modified inside the FPK archives.
+As you can see, Tex has only included files which are modified inside the project directory.
 
 Once you have finished entering the data, click Do it (build archive) and select an output file.
 
